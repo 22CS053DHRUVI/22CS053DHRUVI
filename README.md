@@ -1,97 +1,100 @@
-<p align="center">
-  <img src="./assets/ai-systems-banner.svg" alt="Dhruvi Patel — Associate AI/ML Engineer | RAG, Agentic AI, NL-to-SQL and Deep Learning" width="100%"/>
-</p>
+<div align="center">
+  <img src="./assets/ai-systems-banner.svg" width="100%" alt="Hi, I'm Dhruvi Patel — Associate AI/ML Engineer"/>
+  <a href="https://github.com/22CS053DHRUVI">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&height=45&lines=Building+intelligence+from+data;Exploring+the+world+of+LLMs+%26+AI+Agents;Turning+complex+problems+into+simple+solutions;Always+learning.+Always+evolving." alt="Building intelligence from data; always learning and evolving"/>
+  </a>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/dhruvi-patel-285876251">LinkedIn</a> ·
-  <a href="https://github.com/22CS053DHRUVI?tab=repositories">Repositories</a> ·
-  <a href="#selected-projects">Selected projects</a>
-</p>
+  <br/>
+  <a href="https://www.linkedin.com/in/dhruvi-patel-285876251"><img src="https://img.shields.io/badge/LinkedIn-Connect-6355B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/22CS053DHRUVI?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore-262039?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories"/></a>
+  <img src="https://api.visitorbadge.io/api/visitors?path=22CS053DHRUVI&label=VISITORS&countColor=%237C3AED&labelStyle=upper" alt="Profile visitors"/>
+</div>
 
-## 01 / The engineer behind the models
+## ✦ A little about me
 
-I'm Dhruvi, an **Associate AI/ML Engineer at Navaera Software Services**, building AI applications that connect natural language with structured and unstructured information.
+```python
+class Dhruvi:
+    def __init__(self):
+        self.role = "Associate AI/ML Engineer"
+        self.company = "Navaera Software Services"
+        self.education = "B.Tech Computer Engineering | CHARUSAT"
+        self.passion = ["Artificial Intelligence", "Problem Solving"]
+        self.focus = ["Generative AI", "Agentic AI", "LLMs", "RAG"]
+        self.currently_learning = ["AI System Design", "Scalable AI Systems"]
 
-My interests span the full AI application lifecycle — understanding a question, retrieving the right context, orchestrating tools, validating outputs and delivering a useful response.
-
-- **Today:** Enterprise conversational AI, agentic workflows, RAG, semantic search and natural-language-to-SQL.
-- **Currently exploring:** AI system design, retrieval evaluation, reliable LLM orchestration and scalable inference.
-- **Background:** B.Tech in Computer Engineering, CHARUSAT (2022–2026).
-- **Certification:** Oracle Cloud Infrastructure 2024 Generative AI Certified Professional.
-
-## 02 / How I think about AI systems
-
-```mermaid
-flowchart LR
-    Q["User question"] --> U["Understand intent"]
-    U --> R["Retrieve knowledge"]
-    U --> S["Query structured data"]
-    U --> T["Select tools"]
-    R --> V["Validate & synthesize"]
-    S --> V
-    T --> V
-    V --> A["Grounded response"]
+    def philosophy(self):
+        return "Stay curious. Keep building. Never stop learning."
 ```
 
-*An illustrative design pattern for AI assistants, not an internal company architecture.*
+I love exploring how machines understand language, retrieve knowledge, reason and turn information into something useful. My journey has evolved from training ML models to engineering intelligent applications.
 
-| Engineering focus | What I work with |
-| :--- | :--- |
-| Understand | Intent classification, entity extraction, context management |
-| Retrieve | Embeddings, semantic search, vector databases, RAG |
-| Reason & act | LLMs, agentic workflows, tool calling, NL-to-SQL |
-| Deliver | API integration, validation, Docker, application design |
+## ✦ My AI universe
 
-## 03 / Selected projects
+<div align="center">
 
-| Project | What it explores | Stack |
-| :--- | :--- | :--- |
-| **[EduQuest](https://github.com/Dhruvimahale08/Retrival-Augmented-Generation)** · Team project | NCERT textbook Q&A with contextual retrieval and page references. Originally notebook-based; standalone deployment is a planned milestone. | MPNet, FAISS, Mistral, Gradio |
-| **[EduGenius Squad](https://github.com/22CS053DHRUVI/EduGenius)** · Personal repository | Agent-based generation of academic documents and presentations from PDFs and web resources. | Agno, Gemini, Streamlit |
-| **[Calmsea](https://github.com/Dhruvimahale08/Mental-health-detection)** · Team project | Academic NLP and questionnaire-based mental health screening prototype, not a diagnostic tool. | RoBERTa, Flask, Python |
-| **[Shadow Link](https://github.com/22CS053DHRUVI/Shadow-Link)** · Personal repository | A two-player browser game prototype exploring real-time state synchronization and cross-instance messaging. | JavaScript, WebSockets, Redis |
+| 🧠 Intelligence | 🔮 Generative AI | ⚡ AI Engineering |
+| :---: | :---: | :---: |
+| Machine Learning | Large Language Models | AI Agents |
+| Deep Learning | Retrieval-Augmented Generation | Tool Calling & Orchestration |
+| NLP & Transformers | Semantic Search & Embeddings | Natural Language to SQL |
+| Computer Vision | Prompt Engineering | APIs & System Design |
 
-### Collaborative explorations
+</div>
 
-- [AI-powered career assistant](https://github.com/prit2504/resume_ai_agent) — collaborative repository exploring resume parsing, semantic job matching and multi-provider LLM services.
-- [Bank management system](https://github.com/ShrutiPanchal1024/TechTeen) — early C++ team project.
-- [Academic web project](https://github.com/DarshPatel4/SGP-SEM3) and [employee management interface](https://github.com/DarshPatel4/Advanced_Employee_Management_System) — collaborative learning projects.
+## ✦ Technologies I work with
 
-## 04 / My engineering toolkit
+<div align="center">
 
-**Languages**  
-![Python](https://img.shields.io/badge/Python-172a3e?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-172a3e?style=flat-square)
-![C++](https://img.shields.io/badge/C%2B%2B-172a3e?style=flat-square&logo=cplusplus&logoColor=white)
+**Languages & Data**
 
-**AI & orchestration**  
-![PyTorch](https://img.shields.io/badge/PyTorch-172a3e?style=flat-square&logo=pytorch)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-172a3e?style=flat-square&logo=huggingface)
-![LangChain](https://img.shields.io/badge/LangChain-172a3e?style=flat-square)
-![Agno](https://img.shields.io/badge/Agno-172a3e?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-172a3e?style=flat-square)
-![Agentic AI](https://img.shields.io/badge/Agentic%20AI-172a3e?style=flat-square)
+<img src="https://skillicons.dev/icons?i=py,cpp,mysql,postgres&theme=dark" alt="Python, C++, MySQL, PostgreSQL"/>
 
-**Data & infrastructure**  
-![Qdrant](https://img.shields.io/badge/Qdrant-172a3e?style=flat-square)
-![FAISS](https://img.shields.io/badge/FAISS-172a3e?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-172a3e?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-172a3e?style=flat-square&logo=mysql&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-172a3e?style=flat-square&logo=fastapi)
-![Docker](https://img.shields.io/badge/Docker-172a3e?style=flat-square&logo=docker)
-![Git](https://img.shields.io/badge/Git-172a3e?style=flat-square&logo=git)
+**AI, Machine Learning & Deep Learning**
 
-## 05 / Building in public
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" alt="PyTorch and scikit-learn"/>
 
-My next personal engineering milestone is to turn **EduQuest** from an academic notebook into a reproducible, deployable RAG application.
+<br/>
 
-- [ ] Separate ingestion, retrieval and generation into reusable modules.
-- [ ] Externalize configuration and model credentials.
-- [ ] Add retrieval and answer-quality evaluation.
-- [ ] Package the application and publish a working demo.
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/LangGraph-55469B?style=for-the-badge&logoColor=white" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/Agno-845EC2?style=for-the-badge" alt="Agno"/>
+<br/>
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" alt="Qdrant"/>
+<img src="https://img.shields.io/badge/FAISS-4267B2?style=for-the-badge" alt="FAISS"/>
+<img src="https://img.shields.io/badge/Ollama-29243D?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
+<img src="https://img.shields.io/badge/NumPy-4D77CF?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Pandas-5946A0?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
 
-Earlier experiments are part of my journey: [DSA](https://github.com/22CS053DHRUVI/DSA_PRACTICAL), [React blog](https://github.com/22CS053DHRUVI/Blog_website), [PHP employee management](https://github.com/22CS053DHRUVI/Employee_Management_System) and [Python utilities](https://github.com/22CS053DHRUVI/Python_Project).
+**Backend, Deployment & Developer Tools**
 
----
+<img src="https://skillicons.dev/icons?i=fastapi,flask,docker,git,github,vscode&theme=dark" alt="FastAPI, Flask, Docker, Git, GitHub and VS Code"/>
 
-<p align="center"><i>Turning curiosity into code — and code into meaningful impact.</i></p>
+</div>
+
+## ✦ My GitHub in motion
+
+<div align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=22CS053DHRUVI&show_icons=true&theme=tokyonight&hide_border=true&title_color=C4B5FD&icon_color=F9A8D4&bg_color=17132B" alt="GitHub statistics"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=22CS053DHRUVI&layout=compact&theme=tokyonight&hide_border=true&title_color=C4B5FD&bg_color=17132B" alt="Top languages in public repositories"/>
+  <br/>
+  <img width="75%" src="https://streak-stats.demolab.com?user=22CS053DHRUVI&theme=tokyonight&hide_border=true&background=17132B&ring=C4B5FD&fire=F9A8D4&currStreakLabel=C4B5FD" alt="GitHub contribution streak"/>
+  <br/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=22CS053DHRUVI&bg_color=17132b&color=c4b5fd&line=f9a8d4&point=67e8f9&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
+</div>
+
+## ✦ Beyond the code
+
+<div align="center">
+
+🎓 CHARUSAT Graduate &nbsp; • &nbsp; ☁️ OCI Generative AI Certified Professional
+
+🌱 Exploring AI system design &nbsp; • &nbsp; 💜 Learning something new every day
+
+<br/>
+
+<i>“Turning curiosity into code — and code into meaningful impact.”</i>
+
+<img width="100%" src="./assets/profile-footer.svg" alt="Think differently. Build with purpose."/>
+
+</div>
