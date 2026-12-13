@@ -76,7 +76,7 @@ I love exploring how machines understand language, retrieve knowledge, reason an
 
 <div align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=22CS053DHRUVI&show_icons=true&theme=tokyonight&hide_border=true&title_color=C4B5FD&icon_color=F9A8D4&bg_color=17132B" alt="GitHub statistics"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=22CS053DHRUVI&layout=compact&theme=tokyonight&hide_border=true&title_color=C4B5FD&bg_color=17132B" alt="Top languages in public repositories"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=22CS053DHRUVI&hide=php&layout=compact&theme=tokyonight&hide_border=true&title_color=C4B5FD&bg_color=17132B" alt="Top languages in public repositories"/>
   <br/>
   <img width="75%" src="https://streak-stats.demolab.com?user=22CS053DHRUVI&theme=tokyonight&hide_border=true&background=17132B&ring=C4B5FD&fire=F9A8D4&currStreakLabel=C4B5FD" alt="GitHub contribution streak"/>
   <br/>
